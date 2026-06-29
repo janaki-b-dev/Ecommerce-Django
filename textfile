@@ -1,0 +1,46 @@
+PROJECT_ECOM
+│
+├── E_commerce       # outer folder
+│   │
+│   ├── E_com_App   #App folder
+│   │   │
+│   │   ├── __pycache__
+│   │   ├── migrations
+│   │   │
+│   │   ├── static
+│   │   │   └── E_com_App
+│   │   │        └── register
+│   │   │             ├── css    # css files 
+│   │   │             ├── images # for images
+│   │   │             └── js     # for javascript 
+│   │   │
+│   │   ├── templates
+│   │   │   └── E_com_App
+│   │   │        └── register   #create HTML pages here 
+│   │   │
+│   │   ├── __init__.py
+│   │   ├── admin.py
+│   │   ├── apps.py
+|   |   ├── forms.py
+│   │   ├── models.py
+│   │   ├── tests.py
+|   |   ├── urls.py
+│   │   └── views.py
+│   │
+│   ├── E_commerce      #main project folder 
+│   │   ├── settings.py
+│   │   ├── urls.py
+│   │   ├── asgi.py
+│   │   └── wsgi.py
+│   │
+│   ├── db.sqlite3
+│   └── manage.py       
+│
+└── env
+
+
+install 
+------- -------
+pillow  12.1.1
+pip     23.2.1
+PyMySQL 1.1.2
